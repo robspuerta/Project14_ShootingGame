@@ -21,7 +21,7 @@ The riskiest assumption was not technical. It was whether this is fun. So I vali
 ## My Role
 - **Strategy and Discovery.** Defined who this is for and what success means: a quick match for busy people, with minimum friction (no install, onboarding, tutorial, ads, or complex setup). Chose which experiments to run and the decision each one would inform.
 - **AI prototyping.** Iterated on concepts, game modes, maps, and rules with Claude Opus 5.6 by Anthropic. I set the context, direction, and constraints. UI wasn't the focus.
-- **User feedback and fast iteration.** Shared it with friends to learn what felt simple and fun, and what felt like friction or boring. Two questions guided it: "What made you come back?" and "Would you challenge somebody?"
+- **User feedback and fast iteration.** Shared it with friends to learn what felt simple and fun, and what felt like friction or boring. Two questions key questions at the end: "What made you come back?" and "Would you challenge somebody?"
 - **Analytics through simulation.** Ran bot vs bot simulations to make the bots more challenging, balance the maps, and make sure no single strategy wins every match. Much harder than expected, and the most fun part: measuring "fun".
 
 ## Impact
