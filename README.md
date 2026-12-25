@@ -12,14 +12,14 @@ My friends and I wanted a game we could start from a group chat in seconds. Most
 
 **Shooting Game** is a top-down 2D strategy game. You don't aim or shoot. You draw a route for each troop, and they move and fire on their own. You win by planning in real time: redraw routes, change formations, split your team, and call a retreat while the fight is happening.
 
-The riskiest assumption was not technical. It was whether this is fun. So I validated the fun with an AI-built prototype before building any infrastructure.
+The riskiest assumption was not technical. It was whether this is fun. So I validated the "fun" with an AI-built prototype before building any infrastructure.
 
 <p align="center">
   <img src="assets/screens.png" width="760" alt="Five maps in an 8-bit arcade style: route planning, a fight under fog of war, a Botín match with boosters, a kamikaze explosion, and three teams under fog of war">
 </p>
 
 ## My Role
-- **Strategy and discovery.** Defined who this is for and what success means: a quick match for busy people, with minimum friction (no install, onboarding, tutorial, ads, or complex setup). Chose which experiments to run and the decision each one would inform.
+- **Strategy and Discovery.** Defined who this is for and what success means: a quick match for busy people, with minimum friction (no install, onboarding, tutorial, ads, or complex setup). Chose which experiments to run and the decision each one would inform.
 - **AI prototyping.** Iterated on concepts, game modes, maps, and rules with Claude Opus 5.6 by Anthropic. I set the context, direction, and constraints. UI wasn't the focus.
 - **User feedback and fast iteration.** Shared it with friends to learn what felt simple and fun, and what felt like friction or boring. Two questions guided it: "What made you come back?" and "Would you challenge somebody?"
 - **Analytics through simulation.** Ran bot vs bot simulations to make the bots more challenging, balance the maps, and make sure no single strategy wins every match. Much harder than expected, and the most fun part: measuring "fun".
